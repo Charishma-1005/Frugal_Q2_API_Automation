@@ -1,0 +1,82 @@
+uvicorn.error Started server process [21392]
+uvicorn.error Waiting for application startup.
+uvicorn.error Application startup complete.
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.686878+05:30 POST request=7594e4bfe4854dd5a20f469e50830f73 booking=78a106145408451198b5a0399a041998 key_fp=- stamp=- status=201 elapsed_ms=16.406 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/78a106145408451198b5a0399a041998 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.724092+05:30 PUT request=25d1f0c12c854ffea04882fef2cef096 booking=78a106145408451198b5a0399a041998 key_fp=bb9a4d51aef8 stamp=2026-12-18T11:57:47.702753+05:30 status=200 elapsed_ms=3.605 replay=false
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/78a106145408451198b5a0399a041998 "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.728113+05:30 PUT request=355832803c564cc79b24ba497deffb8a booking=78a106145408451198b5a0399a041998 key_fp=bb9a4d51aef8 stamp=2026-12-18T11:57:47.702753+05:30 status=401 elapsed_ms=1.625 replay=-
+audit server received replay booking=78a106145408451198b5a0399a041998 gap_ms=0.690 bytes=28
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.738109+05:30 POST request=671aacbc244b484fba5cfa10d58a0f6f booking=f7eb6194f6344c0c92955f51613c5edf key_fp=- stamp=- status=201 elapsed_ms=3.327 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f7eb6194f6344c0c92955f51613c5edf "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.742099+05:30 PUT request=9d8b272e1d044fdb92c99510c3c596a0 booking=f7eb6194f6344c0c92955f51613c5edf key_fp=6569b5c6a450 stamp=2026-12-18T11:57:47.742099+05:30 status=200 elapsed_ms=2.594 replay=false
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f7eb6194f6344c0c92955f51613c5edf "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.745098+05:30 PUT request=aaf351d79f6c42d0b25a423a32cb99cf booking=f7eb6194f6344c0c92955f51613c5edf key_fp=6569b5c6a450 stamp=2026-12-18T11:57:47.742099+05:30 status=401 elapsed_ms=2.538 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f7eb6194f6344c0c92955f51613c5edf "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.748100+05:30 PUT request=84a676a76f66495d9b193c55126897db booking=f7eb6194f6344c0c92955f51613c5edf key_fp=6569b5c6a450 stamp=2026-12-18T11:57:47.742099+05:30 status=401 elapsed_ms=16.611 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f7eb6194f6344c0c92955f51613c5edf "HTTP/1.1 409 Conflict"
+audit 2026-12-18T11:57:47.764589+05:30 PUT request=0e80eb3465d5427aab7163ce25b11106 booking=f7eb6194f6344c0c92955f51613c5edf key_fp=6569b5c6a450 stamp=2026-12-18T11:57:47.742099+05:30 status=409 elapsed_ms=4.354 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f7eb6194f6344c0c92955f51613c5edf "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.769687+05:30 PUT request=0193572698214a4abf49225e172cb52d booking=f7eb6194f6344c0c92955f51613c5edf key_fp=6569b5c6a450 stamp=2026-12-18T11:57:47.742099+05:30 status=200 elapsed_ms=3.645 replay=true
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f7eb6194f6344c0c92955f51613c5edf "HTTP/1.1 422 Unprocessable Entity"
+audit 2026-12-18T11:57:47.773686+05:30 PUT request=b89c1f4df8ee4865a4016ad9b9fdc07b booking=f7eb6194f6344c0c92955f51613c5edf key_fp=ca1a14305c0f stamp=2026-12-18T11:57:47.742099+05:30 status=422 elapsed_ms=1.690 replay=-
+audit BEGIN SYNTHETIC detector check
+audit HIGH RISK: unexpected unauthenticated response (200), possible booking disclosure
+audit END SYNTHETIC detector check
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.780626+05:30 POST request=18eeb547141a4a78b33c1a3b39316e8f booking=6ffcce67e3474181a35e5b8016d1da8b key_fp=- stamp=- status=201 elapsed_ms=4.616 replay=-
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.787988+05:30 POST request=d03230cb14864221a06fdb4ac6ef35c3 booking=8faa289203d24323990c9704833815c1 key_fp=- stamp=- status=201 elapsed_ms=2.339 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/8faa289203d24323990c9704833815c1 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.791987+05:30 PUT request=5eec3af7da444f8397be71181ffd6846 booking=8faa289203d24323990c9704833815c1 key_fp=60ebb947f833 stamp=2026-12-18T11:57:47.790987+05:30 status=200 elapsed_ms=3.346 replay=false
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.797586+05:30 POST request=8ae05b33b6314b98b49c559fa407ec74 booking=6364043cc4e544d392b170d59a62ce65 key_fp=- stamp=- status=201 elapsed_ms=4.055 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/6364043cc4e544d392b170d59a62ce65 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.802585+05:30 PUT request=ad5a31abf1614e878f25eb691ce514f3 booking=6364043cc4e544d392b170d59a62ce65 key_fp=05443d1c3d98 stamp=2026-12-18T11:57:47.801584+05:30 status=200 elapsed_ms=5.428 replay=false
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/6364043cc4e544d392b170d59a62ce65 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.808257+05:30 PUT request=be7d92879a3c466eb68be07b543e77f5 booking=6364043cc4e544d392b170d59a62ce65 key_fp=05443d1c3d98 stamp=2026-12-18T11:57:47.801584+05:30 status=200 elapsed_ms=2.746 replay=true
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.813258+05:30 POST request=2bff9129b28e4373acf8408a12e5c162 booking=346768e4d50543f282733e73150526b1 key_fp=- stamp=- status=201 elapsed_ms=6.126 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/346768e4d50543f282733e73150526b1 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.821674+05:30 PUT request=9cb2fd70612045ea9587f1b94797fe4a booking=346768e4d50543f282733e73150526b1 key_fp=6a1ba987a692 stamp=2026-12-18T11:57:47.820666+05:30 status=200 elapsed_ms=4.454 replay=false
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/346768e4d50543f282733e73150526b1 "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.826318+05:30 PUT request=88c4f617dc43469faa4bbd2f40baee53 booking=346768e4d50543f282733e73150526b1 key_fp=6a1ba987a692 stamp=2026-12-18T11:57:47.820666+05:30 status=401 elapsed_ms=2.222 replay=-
+audit unauthenticated replay gap_ms=0.190
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.831319+05:30 POST request=408dadc2ce9044dea0486fb5b36ef80c booking=9c8d2c0a7d7f4d19aaaa0072411ad204 key_fp=- stamp=- status=201 elapsed_ms=4.803 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/9c8d2c0a7d7f4d19aaaa0072411ad204 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.838316+05:30 PUT request=6c6c5b6da74b4af4a74d28f441c82bf8 booking=9c8d2c0a7d7f4d19aaaa0072411ad204 key_fp=7bef447ad1c5 stamp=2026-12-18T11:57:47.837330+05:30 status=200 elapsed_ms=4.694 replay=false
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/9c8d2c0a7d7f4d19aaaa0072411ad204 "HTTP/1.1 409 Conflict"
+audit 2026-12-18T11:57:47.844230+05:30 PUT request=4e55d719716c43ca9e3300835dae02a7 booking=9c8d2c0a7d7f4d19aaaa0072411ad204 key_fp=7bef447ad1c5 stamp=2026-12-18T11:57:47.837330+05:30 status=409 elapsed_ms=2.986 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/9c8d2c0a7d7f4d19aaaa0072411ad204 "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.847232+05:30 PUT request=afdcbb5aa9104908b0d2f7fa884fdac7 booking=9c8d2c0a7d7f4d19aaaa0072411ad204 key_fp=7bef447ad1c5 stamp=2026-12-18T11:57:47.837330+05:30 status=401 elapsed_ms=4.060 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/9c8d2c0a7d7f4d19aaaa0072411ad204 "HTTP/1.1 200 OK"
+audit 2026-12-18T11:57:47.852284+05:30 PUT request=fd87ff03877e459ca15f4951ac0e41e1 booking=9c8d2c0a7d7f4d19aaaa0072411ad204 key_fp=7bef447ad1c5 stamp=2026-12-18T11:57:47.837330+05:30 status=200 elapsed_ms=5.188 replay=true
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.859482+05:30 POST request=a03cb2088d454320b03edac2cff50313 booking=f6ee0e2c975c43cf86063a45fd828caa key_fp=- stamp=- status=201 elapsed_ms=3.789 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f6ee0e2c975c43cf86063a45fd828caa "HTTP/1.1 400 Bad Request"
+audit 2026-12-18T11:57:47.866015+05:30 PUT request=f1df69a80b5c48efab4af071e1dea8a2 booking=f6ee0e2c975c43cf86063a45fd828caa key_fp=f1234d75178d stamp=2026-12-18T11:57:47.864491+05:30 status=400 elapsed_ms=3.422 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f6ee0e2c975c43cf86063a45fd828caa "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.870012+05:30 PUT request=4c0f85bd1263478f8caba4d249c8a2cd booking=f6ee0e2c975c43cf86063a45fd828caa key_fp=f1234d75178d stamp=2026-12-18T11:57:47.864491+05:30 status=401 elapsed_ms=2.500 replay=-
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.875013+05:30 POST request=6411e95470514e58bd6efafc14118c51 booking=f3c846e8f3e847f59c75a1b5ebedd3d0 key_fp=- stamp=- status=201 elapsed_ms=2.232 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f3c846e8f3e847f59c75a1b5ebedd3d0 "HTTP/1.1 400 Bad Request"
+audit 2026-12-18T11:57:47.879007+05:30 PUT request=33fb0c05a37c437e9651ca370e3716de booking=f3c846e8f3e847f59c75a1b5ebedd3d0 key_fp=60e05bd1b195 stamp=2026-12-18T11:57:47.878011+05:30 status=400 elapsed_ms=4.289 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/f3c846e8f3e847f59c75a1b5ebedd3d0 "HTTP/1.1 401 Unauthorized"
+audit 2026-12-18T11:57:47.884086+05:30 PUT request=9ea7d3fa5e6848a8bdaa9e5e8978e0ad booking=f3c846e8f3e847f59c75a1b5ebedd3d0 key_fp=60e05bd1b195 stamp=2026-12-18T11:57:47.878011+05:30 status=401 elapsed_ms=4.867 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/10d7456920a7455ea93c7bf9619b11e6 "HTTP/1.1 404 Not Found"
+audit 2026-12-18T11:57:47.892490+05:30 PUT request=ab660a31fc934a959850f721e77028c7 booking=10d7456920a7455ea93c7bf9619b11e6 key_fp=c2c7db3e3dec stamp=2026-12-18T11:57:47.891489+05:30 status=404 elapsed_ms=2.559 replay=-
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 201 Created"
+audit 2026-12-18T11:57:47.896893+05:30 POST request=bef2bc99642a4881810acb6a71819e21 booking=be50f25623bf465194691954c48733ad key_fp=- stamp=- status=201 elapsed_ms=3.088 replay=-
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 422 Unprocessable Entity"
+audit 2026-12-18T11:57:47.900891+05:30 POST request=5b91558e98f148f79d916bd93efe897b booking=- key_fp=- stamp=- status=422 elapsed_ms=5.162 replay=-
+httpx HTTP Request: PUT http://127.0.0.1:54645/bookings/be50f25623bf465194691954c48733ad "HTTP/1.1 422 Unprocessable Entity"
+audit 2026-12-18T11:57:47.906108+05:30 PUT request=972470b84ccc4ccb9643cf462db1da0d booking=be50f25623bf465194691954c48733ad key_fp=34a7243b4929 stamp=2026-12-18T11:57:47.906108+05:30 status=422 elapsed_ms=2.467 replay=-
+httpx HTTP Request: POST http://127.0.0.1:54645/bookings "HTTP/1.1 422 Unprocessable Entity"
+audit 2026-12-18T11:57:47.909116+05:30 POST request=5dffaf92601a49cbab3dd90152db4e22 booking=- key_fp=- stamp=- status=422 elapsed_ms=1.665 replay=-
+uvicorn.error Shutting down
+uvicorn.error Waiting for application shutdown.
+uvicorn.error Application shutdown complete.
+uvicorn.error Finished server process [21392]

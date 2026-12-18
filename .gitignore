@@ -1,0 +1,12 @@
+
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Keep Q2 execution evidence
+reports/*
+!reports/
+!reports/audit.log
+!reports/results.xml
